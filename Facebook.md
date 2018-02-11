@@ -1,0 +1,79 @@
+# 1. Facebook アプリの追加
+
+[Facebook for developers](https://developers.facebook.com/apps/) へアクセスし、「＋新しいアプリを追加」ボタンをクリックします。
+
+<img width="821.25" alt="2018-02-01_0823_001.png (57.2 kB)" src="https://files.esa.io/uploads/production/attachments/8158/2018/02/01/4181/0f77b420-d5b6-4534-a950-093021ee3e91.png">
+
+「新しいアプリIDを作成」画面が表示されましたら、次の通りに入力します。
+
+|入力項目|入力値||
+| --- | --- | --- |
+|表示名| (任意) | 何を入れても構いません |
+| 連絡先メールアドレス | お問い合わせ用として使用しているメールアドレスを入力 |  |
+
+<img width="794.25" alt="2018-02-01_0825.png (62.6 kB)" src="https://files.esa.io/uploads/production/attachments/8158/2018/02/01/4181/005721f2-b338-4af4-a9dd-7c2021d7b94f.png">
+
+入力後は「アプリIDを作成してください」ボタンをクリックします。クリック後に「アプリダッシュボード」画面に遷移されます。「アプリダッシュボード」へ遷移後、**まず画面上部にあります「アプリID」を控えて下さい。**
+
+<img width="1242" alt="2018-02-01_0832.png (110.6 kB)" src="https://files.esa.io/uploads/production/attachments/8158/2018/02/01/4181/0a7de0ec-c64d-41ea-99f5-984d18c4a1b4.png">
+
+次に、画面左側にあります「設定」メニューをクリックし、「ベーシック」をクリックしてください。
+
+<img width="947.25" alt="2018-02-01_0836.png (55.7 kB)" src="https://files.esa.io/uploads/production/attachments/8158/2018/02/01/4181/2b159d28-04fd-4bfa-ade3-1d26690b78b3.png">
+
+このページに記載されている、「アプリID」と「app secret」(「表示」ボタンをクリックすると表示されます)をメモして下さい。
+
+# 2. Shared Panel(Moodle)の全体設定
+
+Shared Panelの設定には2種類あり、「Moodle全体設定」と「活動個別設定」があります。
+Facebookアプリケーション設定やTwitterのトークン情報などは複数のShared Panelで共通して使用できるため、「Moodle全体設定」にあります。
+
+まず、「サイト管理」-> 「プラグイン」へ設定画面を移動させます。
+
+<img width="1439.25" alt="2018-02-03_1504.png (77.6 kB)" src="https://img.esa.io/uploads/production/attachments/8158/2018/02/03/4181/9ba591ca-ac2f-4e68-980b-eeda2b340693.png">
+
+次に、「活動モジュール」の「SharedPanel」をクリックして下さい。
+
+<img width="767.25" alt="2018-02-03_1511.png (36.7 kB)" src="https://img.esa.io/uploads/production/attachments/8158/2018/02/03/4181/21acdfe9-3c6b-4748-8ba6-a75deec32c35.png">
+
+設定画面が次の通り表示されます。
+
+<img width="648" alt="2018-02-03_1512.png (52.0 kB)" src="https://img.esa.io/uploads/production/attachments/8158/2018/02/03/4181/2b6717ee-a77e-40c6-b333-e42b06e7c168.png">
+
+設定項目は下記の通りです。
+
+|設定項目| 設定値 |
+| --- | --- |
+| Facebook app ID | アプリID |
+| Facebook secret | app secret |
+| Facebook redirect URL | 入力不要です(将来的にこの項目は削除されます) |
+| Facebook token | 入力不要です((将来的にこの項目は削除されます)) |
+
+# 3. Facebook グループを作成
+インポート対象とするFacebookグループを作成します。既に作成したグループを使用する場合、この手順はスキップしてください。
+
+<img width="157.5" alt="2018-02-11_1658.png (32.6 kB)" src="https://img.esa.io/uploads/production/attachments/8158/2018/02/11/4181/bcc0056b-e93e-47e3-bcf5-2c23149ffb48.png">
+
+グループ名などを入力してください。
+※注意 `プライバシー設定を選択`で`非公開グループ`を選択すると、SharedPanelから正常にインポート出来なくなります。`公開`にするようお願いします。
+
+<img width="411.75" alt="2018-02-11_1700.png (81.1 kB)" src="https://img.esa.io/uploads/production/attachments/8158/2018/02/11/4181/efb6a080-8dc5-4145-808a-e73736c2d15a.png">
+
+# 4. FacebookグループIDをShared Panelに設定
+
+作成したSharedPanelの設定画面に、FacebookグループIDを設定します。FacebookグループIDは、FacebookグループページのURLから確認します。
+FacebookグループIDは、グループページのURL最後の数字です。
+(https://www.facebook.com/groups/(FacebookグループID)/)
+
+## 例
+FacebookグループのURLが下記のような場合、FacebookグループIDは、URLの末尾`2023365117881567`となります。
+
+```
+https://www.facebook.com/groups/2023365117881567/
+```
+
+<img width="657" alt="2018-02-11_1703.png (16.8 kB)" src="https://img.esa.io/uploads/production/attachments/8158/2018/02/11/4181/bc5f6bc2-2de6-47fd-92be-2dc432b8437c.png">
+
+次に、コースに作成したShared Panelの設定画面を開き、FacebookグループIDを入力します。
+
+<img width="443.25" alt="2018-02-11_1706.png (4.8 kB)" src="https://img.esa.io/uploads/production/attachments/8158/2018/02/11/4181/a9495049-7243-43d9-b446-98f583541965.png">
