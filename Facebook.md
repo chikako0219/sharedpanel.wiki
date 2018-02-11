@@ -2,7 +2,7 @@
 
 [Facebook for developers](https://developers.facebook.com/apps/) へアクセスし、「＋新しいアプリを追加」ボタンをクリックします。
 
-<img width="821.25" alt="2018-02-01_0823_001.png (57.2 kB)" src="https://files.esa.io/uploads/production/attachments/8158/2018/02/01/4181/0f77b420-d5b6-4534-a950-093021ee3e91.png">
+<img width="821.25" alt="2018-02-01_0823_001.png (57.2 kB)" src="https://img.esa.io/uploads/production/attachments/8158/2018/02/11/4181/2cbf4238-9b90-4109-a9f2-1819be422c20.png">
 
 「新しいアプリIDを作成」画面が表示されましたら、次の通りに入力します。
 
@@ -11,15 +11,15 @@
 |表示名| (任意) | 何を入れても構いません |
 | 連絡先メールアドレス | お問い合わせ用として使用しているメールアドレスを入力 |  |
 
-<img width="794.25" alt="2018-02-01_0825.png (62.6 kB)" src="https://files.esa.io/uploads/production/attachments/8158/2018/02/01/4181/005721f2-b338-4af4-a9dd-7c2021d7b94f.png">
+<img width="794.25" alt="2018-02-01_0825.png (62.6 kB)" src="https://img.esa.io/uploads/production/attachments/8158/2018/02/11/4181/a562dbf2-e24a-4e31-867d-109efb26b92b.png">
 
 入力後は「アプリIDを作成してください」ボタンをクリックします。クリック後に「アプリダッシュボード」画面に遷移されます。「アプリダッシュボード」へ遷移後、**まず画面上部にあります「アプリID」を控えて下さい。**
 
-<img width="1242" alt="2018-02-01_0832.png (110.6 kB)" src="https://files.esa.io/uploads/production/attachments/8158/2018/02/01/4181/0a7de0ec-c64d-41ea-99f5-984d18c4a1b4.png">
+<img width="1242" alt="2018-02-01_0832.png (110.6 kB)" src="https://img.esa.io/uploads/production/attachments/8158/2018/02/11/4181/f2b774da-38e5-4779-a90e-f1b308ef9c2b.png">
 
 次に、画面左側にあります「設定」メニューをクリックし、「ベーシック」をクリックしてください。
 
-<img width="947.25" alt="2018-02-01_0836.png (55.7 kB)" src="https://files.esa.io/uploads/production/attachments/8158/2018/02/01/4181/2b159d28-04fd-4bfa-ade3-1d26690b78b3.png">
+<img width="947.25" alt="2018-02-01_0836.png (55.7 kB)" src="https://img.esa.io/uploads/production/attachments/8158/2018/02/11/4181/3ba111e5-cba3-4fdc-a2f4-b75c2d6fa59f.png">
 
 このページに記載されている、「アプリID」と「app secret」(「表示」ボタンをクリックすると表示されます)をメモして下さい。
 
