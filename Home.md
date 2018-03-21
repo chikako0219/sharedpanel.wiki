@@ -2,9 +2,6 @@
 
 ## Overview
 
-Please note that this version of Shared Panell needs facebook graph API account
-and Twitter API account if you want to import post from Facebook and Twitter.
-
 In this Plugin, you can do:
 
 * Get texts and pictures posted to facebook groups (only public group is avaliable)
