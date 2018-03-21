@@ -23,6 +23,30 @@
 
 このページに記載されている、「アプリID」と「app secret」(「表示」ボタンをクリックすると表示されます)をメモして下さい。
 
+最後に「アプリドメイン」に、Moodleのドメイン(例 : example.com)を入力してください。
+
+## ログイン認証の追加
+
+次に、ログイン認証の設定を追加します。「プロダクト」をクリックします。
+
+<img width="188.25" alt="2018-03-21_2300.png (9.5 kB)" src="https://img.esa.io/uploads/production/attachments/8158/2018/03/21/4181/9d399e9a-482a-488a-b8ef-56d04fffcb70.png">
+
+次に、「Facebookログイン」の「設定」をクリックしてください。
+
+<img width="951" alt="2018-03-21_2303.png (70.8 kB)" src="https://img.esa.io/uploads/production/attachments/8158/2018/03/21/4181/bfe93ff0-23f8-42fb-9d61-fe33e922e7e0.png">
+
+「ウェブ」をクリックしてください。
+
+<img width="917.25" alt="2018-03-21_2304.png (50.8 kB)" src="https://img.esa.io/uploads/production/attachments/8158/2018/03/21/4181/ba743c9f-db23-4170-a406-947528ef31aa.png">
+
+画面左の「設定」をクリックし、クライアントOAuthの設定を行います。
+
+<img width="897.75" alt="2018-03-21_2306.png (81.5 kB)" src="https://img.esa.io/uploads/production/attachments/8158/2018/03/21/4181/808ccf20-bb22-4a0b-93d3-80668994cdfc.png">
+
+|設定項目|設定値|例|
+| --- | --- | --- |
+| Valid OAuth Redirect URIs | MoodleのURL + /mod/sharedpanel/facebook_login.php | https://example.com/mod/sharedpanel/facebook_login.php |
+
 # 2. Shared Panel(Moodle)の全体設定
 
 Shared Panelの設定には2種類あり、「Moodle全体設定」と「活動個別設定」があります。
