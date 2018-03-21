@@ -77,3 +77,11 @@ https://www.facebook.com/groups/2023365117881567/
 次に、コースに作成したShared Panelの設定画面を開き、FacebookグループIDを入力します。
 
 <img width="443.25" alt="2018-02-11_1706.png (4.8 kB)" src="https://img.esa.io/uploads/production/attachments/8158/2018/02/11/4181/a9495049-7243-43d9-b446-98f583541965.png">
+
+グループIDを設定すると、Facebookインポート機能を利用することが出来ます。
+
+5. ユーザーアクセストークンを設定
+
+グループ管理者のFacebookでログインし、もう一度Shared Panel設定画面を開き、「ユーザーアクセストークンを取得する」をクリックしてください。
+
+<img width="919.5" alt="2018-03-21_2010.png (26.9 kB)" src="https://img.esa.io/uploads/production/attachments/8158/2018/03/21/4181/fb466953-2420-442e-b2c9-b71f42d420ab.png">
