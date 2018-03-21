@@ -1,4 +1,19 @@
 # Manual
+
+## Overview
+
+Please note that this version of Shared Panell needs facebook graph API account
+and Twitter API account if you want to import post from Facebook and Twitter.
+
+In this Plugin, you can do:
+
+* Get texts and pictures posted to facebook groups (only public group is avaliable)
+* Get texts and pictures posted with hashtag (e.g. #japan) on Twitter (only public account is avaliable)
+* Get Email (texts and pictures) sent to the designated Email-Address with designated subjects.
+* Get Note on Evernote sent to  the designated Email-Address with designated subjects.
+
+Input texts and pictures to Moodle directly without logging in Moodle.
+
 ## Install
 1. Clone source code from git.
 
